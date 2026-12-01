@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Panel | GymApp</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-gray-100">
+
+    <header class="bg-white shadow">
+        <div class="max-w-4xl mx-auto flex items-center justify-between px-4 py-4">
+            <h1 class="text-xl font-bold">GymApp · Panel de socios</h1>
+            <button id="btnCerrarSesion" class="bg-red-600 text-white text-sm rounded px-4 py-2 hover:bg-red-700">
+                Cerrar sesión
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 py-8 space-y-8">
+
+        <section class="bg-white rounded-lg shadow p-6">
+            <h2 class="text-lg font-semibold mb-4">Inscribir socio</h2>
+
+            <form id="formSocio" class="grid gap-4 sm:grid-cols-2">
+                <div>
+                    <label for="nombre" class="block text-sm font-medium mb-1">Nombre completo</label>
+                    <input id="nombre" type="text" required class="w-full border border-gray-300 rounded px-3 py-2">
+                </div>
+
+                <div>
+                    <label for="documento" class="block text-sm font-medium mb-1">Documento</label>
+                    <input id="documento" type="text" required class="w-full border border-gray-300 rounded px-3 py-2">
+                </div>
+
+                <div>
+                    <label for="fechaNacimiento" class="block text-sm font-medium mb-1">Fecha de nacimiento</label>
+                    <input id="fechaNacimiento" type="date" required
+                        class="w-full border border-gray-300 rounded px-3 py-2">
+                </div>
+
+                <div>
+                    <label for="plan" class="block text-sm font-medium mb-1">Plan</label>
+                    <select id="plan" required class="w-full border border-gray-300 rounded px-3 py-2">
+                        <option value="">Selecciona un plan</option>
+                        <option value="Mensual">Mensual</option>
+                        <option value="Trimestral">Trimestral</option>
+                        <option value="Anual">Anual</option>
+                    </select>
+                </div>
+
+                <div class="sm:col-span-2">
+                    <button type="submit"
+                        class="bg-blue-600 text-white font-medium rounded px-6 py-2 hover:bg-blue-700">
+                        Inscribir
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section class="bg-white rounded-lg shadow p-6">
+            <h2 class="text-lg font-semibold mb-4">Socios inscritos</h2>
+            <div id="listaSocios">
+                <!-- Aquí se mostrará la lista de socios con JavaScript -->
+            </div>
+        </section>
+
+    </main>
+
+</body>
+
+</html>
