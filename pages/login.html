@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Iniciar sesión | GymApp</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../src/output.css" />
 </head>
 
 <body class="min-h-screen bg-gray-100 flex items-center justify-center">
@@ -17,12 +18,12 @@
         <form id="formLogin" class="space-y-4">
             <div>
                 <label for="usuario" class="block text-sm font-medium mb-1">Usuario</label>
-                <input id="usuario" type="text" required class="w-full border border-gray-300 rounded px-3 py-2">
+                <input id="usuario" type="text" required class="w-full border border-gray-300 rounded px-3 py-2" placeholder="admin">
             </div>
 
             <div>
                 <label for="clave" class="block text-sm font-medium mb-1">Contraseña</label>
-                <input id="clave" type="password" required class="w-full border border-gray-300 rounded px-3 py-2">
+                <input id="clave" type="password" required class="w-full border border-gray-300 rounded px-3 py-2" placeholder="Gym2026*">
             </div>
 
             <button type="submit" class="w-full bg-blue-600 text-white font-medium rounded py-2 hover:bg-blue-700">
