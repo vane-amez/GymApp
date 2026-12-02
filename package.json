@@ -19,6 +19,8 @@
   },
   "homepage": "https://github.com/vane-amez/GimApp#readme",
   "dependencies": {
-    "json-server": "^0.17.4"
+    "@tailwindcss/cli": "^4.3.5",
+    "json-server": "^0.17.4",
+    "tailwindcss": "^4.3.5"
   }
 }
