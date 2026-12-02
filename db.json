@@ -1,5 +1,5 @@
 {
-  "admins": [
+  "administradores": [
     { "id": "1", "user": "admin", "password": "Gym2026*" }
   ],
   "members": [
